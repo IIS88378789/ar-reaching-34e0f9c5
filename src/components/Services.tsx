@@ -19,7 +19,10 @@ import serviceComposite1 from "@/assets/service-composite-1.jpg";
 import serviceComposite2 from "@/assets/service-composite-2.jpg";
 import serviceComposite3 from "@/assets/service-composite-3.jpg";
 import serviceUavBlueprint from "@/assets/service-uav-blueprint.png";
-import serviceAgriUav from "@/assets/service-agri-uav.png";
+import serviceAgriUav1 from "@/assets/service-agri-uav-1.png";
+import serviceAgriUav2 from "@/assets/service-agri-uav-2.png";
+import serviceAgriUav3 from "@/assets/service-agri-uav-3.png";
+import serviceAgriUav4 from "@/assets/service-agri-uav-4.png";
 import {
   Carousel,
   CarouselContent,
@@ -71,7 +74,7 @@ const Services = () => {
       icon: Sprout,
       title: t("services.7.title"),
       description: t("services.7.desc"),
-      images: [serviceAgriUav],
+      images: [serviceAgriUav1, serviceAgriUav2, serviceAgriUav3, serviceAgriUav4],
     },
   ];
 
