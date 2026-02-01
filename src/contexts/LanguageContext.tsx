@@ -53,6 +53,8 @@ const translations = {
     "services.5.desc": "風雨測試發動機試車臺, 提供700 PA, 1000 PA ,13級風速測試, 達到TAF 標準測試",
     "services.6.title": "複合材料零組件檢查，維修，無人機研發，製造",
     "services.6.desc": "無人機（UAV）之製作與研發為跨領域系統工程，整合航空工程、機械結構、電子電控、軟體演算法與系統整合測試，確保飛行安全性、任務可靠度與量產可行性。無人機研發不僅是飛行器設計，更是完整任務系統的工程整合。成功的無人機產品，需在性能、可靠度、成本與法規之間取得最佳平衡，並具備持續升級與擴充能力。",
+    "services.7.title": "農業植保無人機之研發製造、任務型系統客製化及飛行操作與安全訓練服務",
+    "services.7.desc": "本團隊專注於農業植保無人機（Agricultural UAV）之整體解決方案，涵蓋自研發設計、系統製造、任務模組客製化，到飛行操作與安全訓練之全流程服務，協助農業單位、農企業與專業代噴團隊提升作業效率、精準度與作業安全性。",
     
     // News
     "news.title": "最新消息",
@@ -162,6 +164,8 @@ const translations = {
     "services.5.desc": "Rain and wind test engine test stand, providing 700 PA, 1000 PA, 13-level wind speed testing, meeting TAF standard testing requirements.",
     "services.6.title": "Composite Component Inspection, Repair, UAV R&D & Manufacturing",
     "services.6.desc": "UAV development and manufacturing is a cross-disciplinary systems engineering effort, integrating aerospace engineering, mechanical structures, electronics and control systems, software algorithms, and system integration testing to ensure flight safety, mission reliability, and production feasibility. UAV development is not just about aircraft design—it's about complete mission system engineering integration. A successful UAV product requires optimal balance between performance, reliability, cost, and regulatory compliance, with continuous upgrade and expansion capabilities.",
+    "services.7.title": "Agricultural UAV R&D, Manufacturing, Mission System Customization & Flight Training",
+    "services.7.desc": "Our team specializes in comprehensive agricultural UAV solutions, covering R&D design, system manufacturing, mission module customization, and full-service flight operation and safety training. We help agricultural units, agribusinesses, and professional spray teams improve operational efficiency, precision, and safety.",
     
     // News
     "news.title": "Latest News",

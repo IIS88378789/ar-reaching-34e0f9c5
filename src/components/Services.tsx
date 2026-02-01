@@ -1,4 +1,4 @@
-import { Plane, Settings, GraduationCap, Wrench, Cog, Layers } from "lucide-react";
+import { Plane, Settings, GraduationCap, Wrench, Cog, Layers, Sprout } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import serviceAircraft1 from "@/assets/service-aircraft-1.jpg";
 import serviceAircraft2 from "@/assets/service-aircraft-2.jpg";
@@ -19,6 +19,7 @@ import serviceComposite1 from "@/assets/service-composite-1.jpg";
 import serviceComposite2 from "@/assets/service-composite-2.jpg";
 import serviceComposite3 from "@/assets/service-composite-3.jpg";
 import serviceUavBlueprint from "@/assets/service-uav-blueprint.png";
+import serviceAgriUav from "@/assets/service-agri-uav.png";
 import {
   Carousel,
   CarouselContent,
@@ -65,6 +66,12 @@ const Services = () => {
       title: t("services.6.title"),
       description: t("services.6.desc"),
       images: [serviceComposite1, serviceComposite2, serviceComposite3, serviceUavBlueprint],
+    },
+    {
+      icon: Sprout,
+      title: t("services.7.title"),
+      description: t("services.7.desc"),
+      images: [serviceAgriUav],
     },
   ];
 
