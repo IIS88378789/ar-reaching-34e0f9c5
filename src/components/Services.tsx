@@ -214,7 +214,7 @@ const Services = () => {
                       <div className="w-24 h-1 bg-gradient-to-r from-accent via-secondary to-transparent" />
                     </div>
                     
-                    <p className="text-lg text-muted-foreground leading-relaxed">
+                    <p className="text-lg text-muted-foreground leading-relaxed whitespace-pre-line">
                       {service.description}
                     </p>
 
