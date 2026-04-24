@@ -12,6 +12,7 @@ import serviceSimulator3 from "@/assets/service-simulator-3.jpg";
 import serviceSimulator4 from "@/assets/service-simulator-4.jpg";
 import serviceEngineTest1 from "@/assets/service-engine-test-1.jpg";
 import serviceEngineTest2 from "@/assets/service-engine-test-2.jpg";
+import serviceEngineTest3 from "@/assets/service-engine-test-3.jpg";
 import serviceA320_1 from "@/assets/service-a320-1.jpg";
 import serviceA320_2 from "@/assets/service-a320-2.jpg";
 import serviceA320_3 from "@/assets/service-a320-3.jpg";
@@ -62,7 +63,7 @@ const Services = () => {
       icon: Cog,
       title: t("services.5.title"),
       description: t("services.5.desc"),
-      images: [serviceEngineTest1, serviceEngineTest2],
+      images: [serviceEngineTest1, serviceEngineTest2, serviceEngineTest3],
     },
     {
       icon: Layers,
