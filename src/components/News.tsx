@@ -98,7 +98,7 @@ const News = () => {
   const featuredNews = newsItems[0];
   const secondaryNews = newsItems.slice(1, 4);
 
-  const renderNewsCard = (item: typeof newsItems[0], index: number, isFeatured = false, isSecondary = false) => (
+  const renderNewsCard = (item: typeof newsItems[0], isFeatured = false, isSecondary = false) => (
     <Card className="overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2 bg-card border border-border/50 group relative h-full">
       <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
       <div className={`relative overflow-hidden bg-muted ${isFeatured ? 'h-72 md:h-96' : isSecondary ? 'h-32' : 'h-40'}`}>
@@ -158,14 +158,14 @@ const News = () => {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
             {/* Featured News - Takes 2 columns */}
             <div className="lg:col-span-2">
-              {renderNewsCard(featuredNews, 0, true)}
+              {renderNewsCard(featuredNews, true)}
             </div>
             
             {/* Secondary News - Stacked in 1 column */}
             <div className="flex flex-col gap-6">
               {secondaryNews.map((item, idx) => (
                 <div key={idx + 1}>
-                  {renderNewsCard(item, idx + 1, false, true)}
+                  {renderNewsCard(item, false, true)}
                 </div>
               ))}
             </div>
@@ -173,6 +173,7 @@ const News = () => {
         </div>
       </div>
 
+      <MroNewsDialog open={isMroDialogOpen} onOpenChange={setIsMroDialogOpen} />
       <NewsDetailDialog open={isDialogOpen} onOpenChange={setIsDialogOpen} />
       <TowflexxNewsDialog open={isTowflexxDialogOpen} onOpenChange={setIsTowflexxDialogOpen} />
       <TadteNewsDialog open={isTadteDialogOpen} onOpenChange={setIsTadteDialogOpen} />
