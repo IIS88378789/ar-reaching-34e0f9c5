@@ -12,7 +12,7 @@ import TadteNewsDialog from "./TadteNewsDialog";
 import newsPartnership from "@/assets/news-partnership.jpg";
 import newsTowflexxDemo from "@/assets/news-towflexx-demo.jpg";
 import newsTadte from "@/assets/news-tadte-2025.jpg";
-import mro2026_1 from "@/assets/mro2026-1.png.asset.json";
+import mro2026_1 from "@/assets/mro2026-1.png";
 
 const News = () => {
   const { t, language } = useLanguage();
@@ -102,7 +102,7 @@ const News = () => {
     <Card className="overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2 bg-card border border-border/50 group relative h-full">
       <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
       <div className={`relative overflow-hidden bg-muted ${isFeatured ? 'h-72 md:h-96' : isSecondary ? 'h-32' : 'h-40'}`}>
-        <img src={typeof item.image === "string" ? item.image : item.image.url} alt={item.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+        <img src={item.image} alt={item.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
         <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
         <div className="absolute bottom-3 left-3 inline-block px-3 py-1 bg-background/90 backdrop-blur-sm text-foreground border border-border rounded text-xs font-semibold tracking-wide">
           {item.category}

@@ -1,10 +1,10 @@
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Calendar } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
-import mro2026Detail1 from "@/assets/mro2026-1.png.asset.json";
-import mro2026Detail2 from "@/assets/mro2026-2.png.asset.json";
-import mro2026Detail3 from "@/assets/mro2026-3.png.asset.json";
-import mro2026Detail4 from "@/assets/mro2026-4.png.asset.json";
+import mro2026Detail1 from "@/assets/mro2026-1.png";
+import mro2026Detail2 from "@/assets/mro2026-2.png";
+import mro2026Detail3 from "@/assets/mro2026-3.png";
+import mro2026Detail4 from "@/assets/mro2026-4.png";
 
 interface MroNewsDialogProps {
   open: boolean;
@@ -63,7 +63,7 @@ const MroNewsDialog = ({ open, onOpenChange }: MroNewsDialogProps) => {
             {details.map((detail, index) => (
               <div key={index} className={`overflow-hidden rounded-lg border border-border ${index === details.length - 1 ? "md:col-span-2" : ""}`}>
                 <img
-                  src={detail.src.url}
+                  src={detail.src}
                   alt={detail.alt}
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                 />
