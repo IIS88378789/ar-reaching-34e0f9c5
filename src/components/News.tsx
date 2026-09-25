@@ -5,15 +5,14 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import Autoplay from "embla-carousel-autoplay";
 import { useRef, useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import MroNewsDialog from "./MroNewsDialog";
 import NewsDetailDialog from "./NewsDetailDialog";
 import TowflexxNewsDialog from "./TowflexxNewsDialog";
 import TadteNewsDialog from "./TadteNewsDialog";
-import newsSimulator from "@/assets/news-simulator-training.jpg";
-import newsMotion from "@/assets/news-motion-platform.jpg";
-import newsExhibition from "@/assets/news-exhibition.jpg";
 import newsPartnership from "@/assets/news-partnership.jpg";
 import newsTowflexxDemo from "@/assets/news-towflexx-demo.jpg";
 import newsTadte from "@/assets/news-tadte-2025.jpg";
+import mro2026_1 from "@/assets/mro2026-1.png.asset.json";
 
 const News = () => {
   const { t, language } = useLanguage();
