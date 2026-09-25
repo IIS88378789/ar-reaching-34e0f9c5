@@ -74,14 +74,16 @@ const News = () => {
       title: "2025 Taipei Aerospace & Defense Technology Exhibition (TADTE 2025)",
       excerpt: "",
       category: "Exhibition",
-      image: newsTadte
+      image: newsTadte,
+      dialog: "tadte"
     },
     {
       date: "May 21, 2025",
       title: "TOWFLEXX TF5 Demo at Fly Jet Aviation",
       excerpt: "Fly Jet Aviation adopts TOWFLEXX TF5 for aircraft towing operations, reducing operator workload and increasing hangar parking capacity.",
       category: "Product Demo",
-      image: newsTowflexxDemo
+      image: newsTowflexxDemo,
+      dialog: "towflexx"
     },
     {
       date: "October 7, 2024",
