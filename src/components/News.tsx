@@ -90,12 +90,13 @@ const News = () => {
       title: "Industry-Academia Cooperation with China University of Science and Technology",
       excerpt: "Our company officially signed an industry-academia cooperation agreement with China University of Science and Technology to jointly promote aviation talent cultivation research.",
       category: "Partnership",
-      image: newsPartnership
+      image: newsPartnership,
+      dialog: "partnership"
     },
   ];
 
   const featuredNews = newsItems[0];
-  const secondaryNews = newsItems.slice(1, 3);
+  const secondaryNews = newsItems.slice(1, 4);
 
   const renderNewsCard = (item: typeof newsItems[0], index: number, isFeatured = false, isSecondary = false) => (
     <Card className="overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2 bg-card border border-border/50 group relative h-full">
@@ -124,11 +125,13 @@ const News = () => {
           variant="link" 
           className="p-0 h-auto text-accent hover:text-accent/80 font-semibold group/btn text-sm"
           onClick={() => {
-            if (index === 0) {
+            if (item.dialog === "mro") {
+              setIsMroDialogOpen(true);
+            } else if (item.dialog === "tadte") {
               setIsTadteDialogOpen(true);
-            } else if (index === 1) {
+            } else if (item.dialog === "towflexx") {
               setIsTowflexxDialogOpen(true);
-            } else if (index === 2) {
+            } else if (item.dialog === "partnership") {
               setIsDialogOpen(true);
             }
           }}
