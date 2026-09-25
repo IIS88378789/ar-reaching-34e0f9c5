@@ -57,9 +57,18 @@ const News = () => {
       title: "中華科技大學簽署產學合作,尹航科技有限公司航空人才培育研究案",
       excerpt: "本公司與中華科技大學正式簽署產學合作協議，共同推動航空人才培育研究計畫，結合產業實務與學術研究，培養專業航空技術人才。",
       category: "合作夥伴",
-      image: newsPartnership
+      image: newsPartnership,
+      dialog: "partnership"
     },
   ] : [
+    {
+      date: "2026",
+      title: "2026 Singapore MRO Show — TOWFLEXX TF6 Remote-Controlled Tug",
+      excerpt: "Heavy-duty remote-controlled towbarless aircraft tug supporting C-130 class military transport aircraft and A320/B737 narrow-body airliner ground towing.",
+      category: "Exhibition",
+      image: mro2026_1,
+      dialog: "mro"
+    },
     {
       date: "September 18, 2025",
       title: "2025 Taipei Aerospace & Defense Technology Exhibition (TADTE 2025)",
