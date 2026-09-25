@@ -19,6 +19,7 @@ const News = () => {
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [isTowflexxDialogOpen, setIsTowflexxDialogOpen] = useState(false);
   const [isTadteDialogOpen, setIsTadteDialogOpen] = useState(false);
+  const [isMroDialogOpen, setIsMroDialogOpen] = useState(false);
   
   const plugin = useRef(Autoplay({
     delay: 3000,
@@ -27,6 +28,14 @@ const News = () => {
   }));
 
   const newsItems = language === "zh" ? [
+    {
+      date: "2026年",
+      title: "2026 新加坡 MRO 展 — TOWFLEXX TF6 遙控拖車",
+      excerpt: "重型遙控式無桿航空器拖車，支援 C-130 等級軍用運輸機及 A320／B737 等窄體客機之地面拖移需求。",
+      category: "展覽活動",
+      image: mro2026_1,
+      dialog: "mro"
+    },
     {
       date: "2025年9月18日",
       title: "2025年台北國際航太暨國防工業展（TADTE 2025）",
