@@ -41,14 +41,16 @@ const News = () => {
       title: "2025年台北國際航太暨國防工業展（TADTE 2025）",
       excerpt: "",
       category: "展覽活動",
-      image: newsTadte
+      image: newsTadte,
+      dialog: "tadte"
     },
     {
       date: "2025年5月21日",
       title: "TOWFLEXX TF5 飛特立航空 DEMO",
       excerpt: "飛特立航空採用 TOWFLEXX TF5 執行拖機工作，減少拖機作業人員負擔和增加機棚場現有區域飛機停放。",
       category: "產品展示",
-      image: newsTowflexxDemo
+      image: newsTowflexxDemo,
+      dialog: "towflexx"
     },
     {
       date: "2024年10月7日",
