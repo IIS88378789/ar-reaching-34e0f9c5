@@ -14,7 +14,7 @@ const Contact = () => {
     {
       title: t("contact.isoAddress"),
       address: t("contact.address2"),
-      mapUrl: "https://www.google.com/maps?q=桃園市大園區五青路312巷51-7號&output=embed"
+      mapUrl: ""
     }
   ];
 
@@ -39,6 +39,12 @@ const Contact = () => {
                 </div>
                 
                 <div className="relative w-full h-[300px] rounded-lg overflow-hidden">
+                  {!location.mapUrl ? (
+                    <div className="w-full h-full flex flex-col items-center justify-center bg-muted gap-2">
+                      <p className="text-2xl font-bold tracking-widest text-primary">COMING SOON</p>
+                      <p className="text-muted-foreground">{location.address}</p>
+                    </div>
+                  ) : (
                   <iframe
                     src={location.mapUrl}
                     width="100%"
@@ -49,6 +55,7 @@ const Contact = () => {
                     referrerPolicy="no-referrer-when-downgrade"
                     title={location.title}
                   ></iframe>
+                  )}
                 </div>
               </CardContent>
             </Card>
