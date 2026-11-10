@@ -111,7 +111,7 @@ const translations = {
     "contact.companyAddress": "公司地址",
     "contact.isoAddress": "ISO 9001 維修廠地址",
     "contact.address1": "桃園市桃園區大興西路二段139巷137號3F",
-    "contact.address2": "桃園市大園區五青路312巷51-7號",
+    "contact.address2": "工廠喬遷中，COMING SOON",
     
     // Footer
     "footer.description": "專業的航空訓練系統與模擬設備供應商，致力於提供最優質的產品與服務。",
@@ -222,7 +222,7 @@ const translations = {
     "contact.companyAddress": "Company Address",
     "contact.isoAddress": "ISO 9001 Repair Facility Address",
     "contact.address1": "3F, No. 137, Lane 139, Sec. 2, Daxing W. Rd., Taoyuan Dist., Taoyuan City",
-    "contact.address2": "No. 51-7, Lane 312, Wuqing Rd., Dayuan Dist., Taoyuan City",
+    "contact.address2": "Facility relocating — COMING SOON",
     
     // Footer
     "footer.description": "Professional aviation training system and simulation equipment supplier, committed to providing the highest quality products and services.",
