@@ -2,6 +2,7 @@ import { Mail, Phone, MapPin } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import logo from "@/assets/logo.png";
 import lineQRCode from "@/assets/line-qrcode.png";
+import { contactDetails } from "@/lib/contact-details";
 
 const Footer = () => {
   const { t } = useLanguage();
@@ -57,11 +58,11 @@ const Footer = () => {
             <ul className="space-y-3 mb-4">
               <li className="flex items-start gap-2 text-sm">
                 <MapPin size={16} className="mt-1 flex-shrink-0" />
-                <span className="opacity-90">{t("contact.address1")}</span>
+                <a href={contactDetails.mapUrl} target="_blank" rel="noopener noreferrer" className="opacity-90 hover:opacity-100">{t("contact.address1")}</a>
               </li>
               <li className="flex items-center gap-2 text-sm">
                 <Phone size={16} className="flex-shrink-0" />
-                <span className="opacity-90">+886-932 332804</span>
+                <a href={contactDetails.phoneHref} className="opacity-90 hover:opacity-100">{contactDetails.phone}</a>
               </li>
               <li className="flex items-center gap-2 text-sm">
                 <Mail size={16} className="flex-shrink-0" />

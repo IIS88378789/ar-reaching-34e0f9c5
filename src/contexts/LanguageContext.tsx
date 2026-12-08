@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from "react";
+import { contactDetails } from "@/lib/contact-details";
 
 type Language = "zh" | "en";
 
@@ -110,8 +111,8 @@ const translations = {
     "contact.subtitle": "歡迎蒞臨參觀",
     "contact.companyAddress": "公司地址",
     "contact.isoAddress": "ISO 9001 維修廠地址",
-    "contact.address1": "桃園市桃園區大興西路二段139巷137號3F",
-    "contact.address2": "工廠喬遷中，COMING SOON",
+    "contact.address1": contactDetails.address.zh,
+    "contact.address2": contactDetails.address.zh,
     
     // Footer
     "footer.description": "專業的航空訓練系統與模擬設備供應商，致力於提供最優質的產品與服務。",
@@ -221,8 +222,8 @@ const translations = {
     "contact.subtitle": "Welcome to visit",
     "contact.companyAddress": "Company Address",
     "contact.isoAddress": "ISO 9001 Repair Facility Address",
-    "contact.address1": "3F, No. 137, Lane 139, Sec. 2, Daxing W. Rd., Taoyuan Dist., Taoyuan City",
-    "contact.address2": "Facility relocating — COMING SOON",
+    "contact.address1": contactDetails.address.en,
+    "contact.address2": contactDetails.address.en,
     
     // Footer
     "footer.description": "Professional aviation training system and simulation equipment supplier, committed to providing the highest quality products and services.",
