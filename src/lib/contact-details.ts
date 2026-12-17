@@ -2,6 +2,15 @@ export const contactDetails = {
   phone: "03-3810658",
   phoneHref: "tel:033810658",
   address: {
+    zh: "桃園市桃園區大興西路二段139巷137號3樓",
+    en: "3F., No. 137, Ln. 139, Sec. 2, Daxing W. Rd., Taoyuan Dist., Taoyuan City, Taiwan",
+  },
+  mapUrl: "https://www.google.com/maps?q=桃園市桃園區大興西路二段139巷137號3樓",
+  mapEmbedUrl: "https://www.google.com/maps?q=桃園市桃園區大興西路二段139巷137號3樓&output=embed",
+};
+
+export const factoryDetails = {
+  address: {
     zh: "338桃園市蘆竹區福祿里六福路46之5號",
     en: "No. 46-5, Liufu Rd., Fulu Village, Luzhu Dist., Taoyuan City 338, Taiwan",
   },
@@ -9,5 +18,4 @@ export const contactDetails = {
   mapEmbedUrl: "https://www.google.com/maps?q=338桃園市蘆竹區福祿里六福路46之5號&output=embed",
 };
 
-// Both locations use the same details because the company and factory are co-located.
-export const contactLocations = [contactDetails, contactDetails];
+export const contactLocations = [contactDetails, factoryDetails];
